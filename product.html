@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--tailwind-->
+     <script src="https://cdn.tailwindcss.com"></script>
+     <!--bootsrap-->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <!--Font awesome-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+ <!-- aosanimation -->
+      <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<style>
+    *{
+        padding: 0;
+        border: 0;
+    }
+    body{
+        font-family: sans-serif;
+    }
+    h1,h2{
+        font-family:"Libertinus Serif", serif;
+    }
+    .bg-royal{
+        background-color: rgb(168, 214, 184);
+    }
+    .bg-royal-gradient {
+      background: linear-gradient(135deg, #145944 0%, #2e7f58 50%, #044540 100%);
+    }
+    .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .card h3 {
+            margin: 15px 0 5px;
+           
+        }
+        .card p {
+            color: #b84e8e;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .btn {
+            display: inline-block;
+            background-color:black;
+            color: white;
+            padding: 10px 20px;
+            margin: 10px 0 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #56b091;
+        }
+</style>    
+</head>
+<body>
+       <!-- Navbar -->
+<nav class=" ">
+  <div id="head" class="w-full fixed  bg-royal flex justify-between items-center">
+    <!-- Logo -->
+    <div class="flex items-center gap-x-4">
+      <img src="https://cdn.pixabay.com/photo/2021/11/10/23/39/sewing-6785057_1280.png" width="60" height="60" class="rounded-full hover-grow" alt="craft Logo">
+      <div class="text-3xl brand text-royal">Craftopia</div>
+    </div>
+
+    <!-- Nav Links -->
+    <ul class="flex space-x-6 items-center">
+      <li>
+        <a href="index.html" class="text-royal hover:text-white transition-colors duration-300">Home</a>
+      </li>
+        <a href="about.html" class="text-royal hover:text-white transition-colors duration-300">About Us</a>
+      </li>
+      <li>
+        <a href="product.html" class="text-royal hover:text-white transition-colors duration-300">Products</a>
+      </li>
+      <li>
+        <a href="contact.html" class="text-royal hover:text-white transition-colors duration-300">Contact</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+<br><br>
+
+ <h2 class="text-bold text-3xl text-center py-5">Popular Items</h2>
+    <section class="products" id="shop">
+        <div data-aos="flip-right">
+         <div class="card">
+            <img src="https://i.pinimg.com/originals/b5/ba/15/b5ba156579e280ab3d33fa6e1c20ef1b.jpg" alt="">
+            <h4>Miniature $ Accessories</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="flip-right">
+        <div class="card">
+            <img src="https://th.bing.com/th/id/R.2f2a74e96e8eed79a0465f0faf873761?rik=4T37kbdS1Buelg&riu=http%3a%2f%2fwww.crafterscorner.in%2fcdn%2fshop%2ffiles%2fDMCP3488_4.jpg%3fcrop%3dcenter%26height%3d1200%26v%3d1717833826%26width%3d1200&ehk=Y7RD6APkP3%2fQRJptxFVRXNVVDETiEV9M9ksHAmvKF%2f4%3d&risl=&pid=ImgRaw&r=0" alt="">
+            <h4>Shrink Prink</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="flip-left">
+          <div class="card">
+            <img src="https://cdn.pixabay.com/photo/2017/12/11/18/13/christmas-3012862_1280.jpg" alt="">
+            <h4>Christian Decoration</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="flip-left">
+         <div class="card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.CppShLzr-jdxzfGlVK1hLwHaEt?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="breads">
+            <h4>Paper $ Cardstocks</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+    </section>
+
+ 
+    <section class="products" id="shop">
+        <div data-aos="flip-right">
+          <div class="card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.tmt_GeQ_vTj8-HvigVTrCAAAAA?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+            <h4>Diy Craft</h4>
+              <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="flip-right">
+        <div class="card">
+            <img src="https://cdn.mos.cms.futurecdn.net/1fa6004a27e069ec2aca049b6d785c3f-1200-80.jpg" alt="">
+            <h4>Ink,Paint & Tools</h4>
+            
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="flip-left">
+          <div class="card">
+            <img src="https://www.crafterscorner.in/cdn/shop/files/Sequins_slices_e71047bb-9125-4823-b015-cdfcd8208ad1.jpg?v=1693557414&width=1920" alt="">
+            <h4>Sequin $ slice</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="flip-left">
+         <div class="card">
+            <img src="https://decortips.com/wp-content/uploads/2019/12/decoupage-materials.jpg?auto=webp&quality=45&width=384&crop=16:9" alt="breads">
+            <h4>Decoupage Materials</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+    </section>
+    
+    
+    
+    <br><br><br>
+   <h2 class="text-bold text-3xl text-center py-5">Handmade Items</h2>
+    <section class="products" id="shop">
+        <div data-aos="fade-right">
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/8f/60/05/8f60054bce65ea14f897e0a0e174b782--contemporary-ceramics-handicraft.jpg" alt="clay">
+            <h4>Handicraft</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="fade-right">
+          <div class="card">
+            <img src="https://wooddad.com/wp-content/uploads/2019/08/WOODEN.png" alt="wood">
+            <h4>Handmade Wood</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="fade-left">
+         <div class="card">
+            <img src="https://st2.depositphotos.com/2925733/5199/i/950/depositphotos_51999723-stock-photo-lots-of-handmade-clay-pots.jpg" alt="clay">
+            <h4>Handmade Clay Pots</h4>
+            <a href="#" class="btn">Buy Now</a>
+         </div>
+        </div>
+        <div data-aos="fade-left">
+          <div class="card">
+            <img src="https://www.holidify.com/images/cmsuploads/compressed/handicrafts_20180222144637.jpg" alt="breads">
+            <h4>Handicraft</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+    </section>
+
+     <h2 class="text-bold text-3xl text-center py-5">Best Seller</h2> 
+    <section class="products" id="shop">
+        <div data-aos="fade-up-right">
+            <div class="card">
+            <img src="https://tse1.explicit.bing.net/th/id/OIP.yMx0U1Vd3ii7DyHvtEUv1wHaFy?w=794&h=620&rs=1&pid=ImgDetMain&o=7&rm=3" alt="bookmark">
+            <h4>Bookmark</h4>
+              <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="fade-up-right">
+          <div class="card">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.4AwDCJMRIeKXTSAIS60NlwHaJ3?w=700&h=933&rs=1&pid=ImgDetMain&o=7&rm=3" alt="kit">
+            <h4>Kits</h4>
+            
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="fade-up-left">
+        <div class="card">
+            <img src="https://www.crafterscorner.in/cdn/shop/files/Sequins_slices_e71047bb-9125-4823-b015-cdfcd8208ad1.jpg?v=1693557414&width=1920" alt="">
+            <h4>Sequin $ slice</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+        <div data-aos="fade-up-left">
+        <div class="card">
+            <img src="https://freerangestock.com/sample/115598/elephant-gifts-in-market.jpg" alt="toys">
+            <h4>Gitf Toys</h4>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+        </div>
+       
+        
+    </section>
+       <!--footer-->
+<footer class="bg-gray-900 text-gray-700 py-8">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Branding & About -->
+      <div>
+        <h2 class="text-2xl text-pink-400">Craftopia</h2>
+        <p class="mt-2 text-sm">Handcrafted in Kerala with love—clay, pottery, and artisanal crafts made by Lisha.</p>
+      </div>
+      <!-- Navigation -->
+      <div>
+        <h3 class="text-white mb-2">Pages</h3>
+        <ul class="space-y-1 text-sm">
+          <li><a href="#" class="hover:underline text-white">Home</a></li>
+          <li><a href="#" class="hover:underline text-white">About</a></li>
+          <li><a href="#" class="hover:underline text-white">Products</a></li>
+          <li><a href="#" class="hover:underline text-wh">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Contact & Social -->
+      <div>
+        <h3 class="text-white mb-2">Connect with Us</h3>
+        <ul class="space-y-1 text-sm">
+          <li>Email: <a href="mailto:contact@craftopia.com" class="hover:focus">contact@craftopia.com</a></li>
+          <li>Phone: <a href="tel:+91XXXXXXXXXX" class="hover:underline">+91‑9867053408</a></li>
+        </ul>
+        
+        <div class="flex space-x-3 mt-4">
+          <!-- Social Icons (SVGs as placeholders) -->
+          <a href="#" class="text-gray-500 hover:text-gray-800"><span class="sr-only">Instagram</span>📸</a>
+          <a href="#" class="text-gray-500 hover:text-gray-800"><span class="sr-only">Facebook</span>📘</a>
+          <a href="#" class="text-gray-500 hover:text-gray-800"><span class="sr-only">Pinterest</span>📌</a>
+        </div>
+      </div>
+    </div>
+    <hr class="mt-[30px] text-white" />
+    <div class="flex items-center justify-center pb-8 pt-[9px] md:py-8">
+      <p class="text-[10px] font-normal text-white md:text-[12px]">
+        © Copyright
+        <!-- -->2024
+        <!-- -->, All Rights Reserved by Craftopia
+      </p>
+    </div>
+    <a href="#" class="block mt-2 text-xs text-gray-500 hover:underline">Privacy Policy</a>
+  </div>
+</footer>
+ <!-- AOS init script -->
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+   
+   
+</body>
+</html>
